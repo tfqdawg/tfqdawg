@@ -3,7 +3,7 @@
 ![C](https://img.shields.io/badge/C-004481?style=for-the-badge&logo=c&logoColor=FFFFFF)
 ![C++](https://img.shields.io/badge/C%2B%2B-004481?style=for-the-badge&logo=cplusplus&logoColor=FFFFFF)
 ![Python](https://img.shields.io/badge/Python-2F6896?style=for-the-badge&logo=python&logoColor=FDD136)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=python&logoColor=FFFFFF)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=FFFFFF)
 ![Bash](https://img.shields.io/badge/Bash-3E474A?style=for-the-badge&logo=gnubash&logoColor=45AA55)
 
 #### Technologies
