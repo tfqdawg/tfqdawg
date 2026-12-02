@@ -16,4 +16,4 @@
 
 ## Ongoing...
 - Learning Nvidia CUDA
-- Machine Learning in C
+- Machine Learning in C/C++
