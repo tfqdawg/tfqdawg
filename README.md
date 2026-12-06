@@ -17,3 +17,4 @@
 ## Ongoing...
 - Learning Nvidia CUDA
 - Machine Learning in C/C++
+- Mathmaxxing
