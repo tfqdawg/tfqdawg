@@ -16,3 +16,4 @@
 
 ## Ongoing...
 - learning mlpack
+- re-implement [doppler-sim](https://github.com/tfqdawg/doppler-sim) in C++
