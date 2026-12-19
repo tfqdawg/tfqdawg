@@ -1,7 +1,8 @@
 ### skills.
 [![languages](https://skillicons.dev/icons?i=c,cpp,nix,py,r,js)](https://skillicons.dev)
+
+### tools.
 [![tools](https://skillicons.dev/icons?i=linux,neovim,git,bash)](https://skillicons.dev)
-[![database](https://skillicons.dev/icons?i=sqlite)](https://skillicons.dev)
 
 ### currently learning.
 [![learning](https://skillicons.dev/icons?i=rust)](https://skillicons.dev)
