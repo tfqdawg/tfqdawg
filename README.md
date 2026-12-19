@@ -1,6 +1,10 @@
 ### skills.
-[![skills](https://skillicons.dev/icons?i=c,cpp,nix,js,py,r,bash,sqlite)](https://skillicons.dev)
+[![languages](https://skillicons.dev/icons?i=c,cpp,nix,py,r,js)](https://skillicons.dev)
+[![tools](https://skillicons.dev/icons?i=linux,neovim,git,bash)](https://skillicons.dev)
+[![database](https://skillicons.dev/icons?i=sqlite)](https://skillicons.dev)
+
+### currently learning.
+[![learning](https://skillicons.dev/icons?i=rust)](https://skillicons.dev)
 
 ### ongoing.
-- learning mlpack.
-- learning Rust.
+- reimplement [anime-tui](https://github.com/tfqdawg/anime-tui) in rust.
