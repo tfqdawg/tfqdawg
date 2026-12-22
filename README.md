@@ -1,2 +1,6 @@
 ### stacks.
 [![stacks](https://skillicons.dev/icons?i=c,cpp,rust,nix,py,r,js,linux,neovim,git,bash,sqlite&theme=dark&perline=10)](https://skillicons.dev)
+
+
+### ongoing.
+- [**MadDawg**](https://github.com/tfqdawg/maddawg) app (currently private).
