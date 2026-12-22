@@ -1,2 +1,2 @@
 ### stacks.
-[![stacks](https://skillicons.dev/icons?i=c,cpp,nix,py,r,js,linux,neovim,git,bash&theme=dark)](https://skillicons.dev)
+[![stacks](https://skillicons.dev/icons?i=c,cpp,rust,nix,py,r,js,linux,neovim,git,bash,sqlite&theme=dark&perline=10)](https://skillicons.dev)
