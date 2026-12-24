@@ -3,4 +3,5 @@
 
 
 ### ongoing.
-- [**MadDawg**](https://github.com/tfqdawg/maddawg) app (currently private).
+- working on [**MadDawg**](https://github.com/tfqdawg/maddawg) app (currently private).
+- learning **systems programming**. 
