@@ -1,7 +1,7 @@
-### stacks.
-[![stacks](https://skillicons.dev/icons?i=c,cpp,rust,nix,py,r,js,linux,neovim,git,bash,sqlite&theme=dark&perline=10)](https://skillicons.dev)
+## stackz.
+[![stackz](https://skillicons.dev/icons?i=c,cpp,rust,nix,py,r,js,linux,neovim,git,bash,sqlite&theme=dark&perline=10)](https://skillicons.dev)
 
 
-### ongoing.
+## ongoing.
 - working on [**MadDawg**](https://github.com/tfqdawg/maddawg) app (currently private).
 - learning **systems programming**. 
