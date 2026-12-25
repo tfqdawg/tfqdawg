@@ -1,5 +1,5 @@
 ## stackz.
-[![stackz](https://skillicons.dev/icons?i=c,cpp,rust,nix,py,js,linux,neovim,git,bash,sqlite&theme=dark&perline=10)](https://skillicons.dev)
+[![stackz](https://skillicons.dev/icons?i=c,cpp,rust,nix,py,js,html,css,linux,neovim,git,bash,sqlite&theme=dark&perline=10)](https://skillicons.dev)
 
 
 ## ongoing.
