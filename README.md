@@ -1,6 +1,5 @@
-## stacks
-[![stackz](https://skillicons.dev/icons?i=c,cpp,lua,nix,py,html,css,linux,vim,git,bash,sqlite&theme=dark&perline=10)](https://skillicons.dev)
+## languages
+[![languages](https://skillicons.dev/icons?i=c,cpp,lua,nix,py,html,css,bash&theme=dark&perline=10)](https://skillicons.dev)
 
-
-## ongoing
-- picking up **systems programming**. 
+## tools
+[![tools](https://skillicons.dev/icons?i=linux,vim,git,sqlite&theme=dark&perline=10)](https://skillicons.dev)
