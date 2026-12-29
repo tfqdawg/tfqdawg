@@ -13,4 +13,3 @@
 ![neovim](https://img.shields.io/badge/Neovim-242937?style=for-the-badge&logo=neovim&logoColor=68A23E)
 ![nix](https://img.shields.io/badge/Nix-242937?style=for-the-badge&logo=nixos&logoColor=7EB7E0)
 ![git](https://img.shields.io/badge/Git-242937?style=for-the-badge&logo=git&logoColor=F03C2E)
-![raylib](https://img.shields.io/badge/Raylib-F9F8F3?style=for-the-badge&logo=raylib&logoColor=101010)
