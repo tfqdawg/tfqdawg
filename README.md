@@ -1,6 +1,5 @@
 #### skills.
 ![c](https://img.shields.io/badge/C-394AAB?style=for-the-badge&logo=c&logoColor=FFFFFE)
-![c++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=FFFFFE)
 ![rust](https://img.shields.io/badge/Rust-E43717?style=for-the-badge&logo=rust&logoColor=FFFFFE)
 ![python](https://img.shields.io/badge/Python-366A95?style=for-the-badge&logo=python&logoColor=FFC937)
 ![javascript](https://img.shields.io/badge/Javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=101010)
