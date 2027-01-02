@@ -1,4 +1,4 @@
-#### skills.
+#### mains.
 ![c](https://img.shields.io/badge/C-394AAB?style=for-the-badge&logo=c&logoColor=F9F8F3)
 ![rust](https://img.shields.io/badge/Rust-E43717?style=for-the-badge&logo=rust&logoColor=F9F8F3)
 ![python](https://img.shields.io/badge/Python-366A95?style=for-the-badge&logo=python&logoColor=FFC937)
